@@ -104,12 +104,9 @@ Because Drift Happens is developed by [James Burchill](https://jamesburchill.com
 
 - [The Vault](https://vault.jamesburchill.com/) brings together practical knowledge, essays, field notes, and resources across business and technology.
 - [Governing Intelligent Systems](https://vault.jamesburchill.com/governing-intelligent-systems/) is the Vault’s technical reading guide, connecting the framework to essays and field notes.
-- [James Media Group](https://jamesmediagroup.ca/) applies this thinking through consulting, custom software, automation, monitoring, and implementation. Its [services](https://jamesmediagroup.ca/services/) support both problems that need investigation and defined projects ready to scope.
-- [Driftinel](https://driftinel.com/) focuses on slipping commitments in approved email accounts, with supporting messages to help an owner decide how to follow up. Access is by invitation; it is not generally available.
-- [Telemetry Sentinel](https://telemetrysentinel.com/) offers tailored remote monitoring proposals for environmental conditions, device telemetry, power, and signals that stop reporting.
+- [The Programmable Business](https://theprogrammablebusiness.com/#principles) starts with an outcome, the rules for reaching it and the person responsible. Drift detection helps that person notice when the evidence contradicts the promise or goes missing.
+- [James Media Group](https://jamesmediagroup.ca/#example) illustrates this with a delivery change. The customer approves the extra charge. Dispatch checks the warehouse record.
 - [JamesBurchill.com](https://jamesburchill.com/) provides a short biography and contact details.
-
-The framework supplies the language and reasoning; the products explore particular applications. Their capabilities and availability are described on their own sites.
 
 This is not a product repository, vendor framework, compliance checklist, or finished doctrine. It is a public working framework intended to become more precise as the language, patterns, and examples are tested against real operational systems.
 
