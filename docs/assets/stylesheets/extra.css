@@ -334,3 +334,7 @@
     grid-template-columns: 1fr;
   }
 }
+
+.md-footer-meta .md-copyright {
+  color: #bdbdbd;
+}
