@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% set title = page.meta.title or page.title or config.site_name %}
+<title>{{ title | e }} | The Vault</title>
+<link rel="canonical" href="{{ vault_url | e }}">
+<link rel="icon" href="/assets/images/mark.svg">
+<meta name="description" content="{{ (page.meta.description or config.site_description) | e }}">
+<meta property="og:title" content="{{ title | e }}">
+<meta property="og:url" content="{{ vault_url | e }}">
+<meta property="og:image" content="{{ (config.site_url ~ (page.meta.social_image or 'assets/images/drift-doctrine-social.png')) | e }}">
+<script>
+  const target = new URL(document.querySelector('link[rel="canonical"]').href);
+  target.search = location.search;
+  target.hash = location.hash;
+  location.replace(target.href);
+</script>
+<meta http-equiv="refresh" content="0;url={{ vault_url | e }}">
+<style>
+  body { max-width: 38rem; margin: 12vh auto; padding: 0 1.25rem; background: #f6f1e5; color: #203830; font: 1.15rem/1.6 Georgia, serif; }
+  h1 { line-height: 1.15; }
+  a { color: #10372e; text-underline-offset: .2em; }
+</style>
+</head>
+<body>
+<main>
+  <p>James Burchill · The Vault</p>
+  <h1>{{ title | e }}</h1>
+  <p><a href="{{ vault_url | e }}">Continue to The Vault →</a></p>
+</main>
+</body>
+</html>
