@@ -2,7 +2,7 @@
 
 Because Drift Happens is James Burchill’s public doctrine for recognizing and responding when businesses, processes, assumptions, and technology drift from their original intent. The technical framework applies this thinking to intelligent and autonomous systems, with vocabulary, principles, patterns, and architectural concepts for keeping them observable, accountable, and aligned.
 
-This is a doctrine/framework repository, not a product repository. It is intended to be the canonical public source for the language and operating model behind drift-aware system design, federated agent governance, runtime control planes, and coherent autonomous AgentOps.
+The current [framework in The Vault](https://vault.jamesburchill.com/because-drift-happens/) is the editorial source. This repository preserves the original Markdown, licences, diagrams and links.
 
 ## What This Is
 
@@ -75,7 +75,7 @@ The public site runs at:
 
 https://becausedrifthappens.com/
 
-The site is built with MkDocs and deployed to GitHub Pages.
+GitHub Pages serves the MkDocs build. The 25 paths listed in `vault_pages.py` use `overrides/vault-redirect.html` to send readers to the matching Vault pages. JavaScript carries the query string and section link. An immediate HTML refresh and a visible link provide fallbacks. These pages return HTTP 200. Keep the old domain, source, assets, verification file and 404 page available.
 
 ## Related Work
 
@@ -96,11 +96,11 @@ After either reading path, readers can complete the [guided exercise](docs/guide
 
 The six-line doctrine is the stable reference within an evolving public framework. Concepts and graphics are working interpretations, examples are hypothetical, and planned work is labelled separately. See the [reading map](docs/reading-map.md#content-maturity) for the maturity definitions.
 
-Each documentation page has YAML front matter with a unique `title` and `description`, a `content_type`, and a `maturity` value. The shared template renders maturity labels, social metadata, and JSON-LD for the website, author, and page. Use `en-CA` for structured-data language and `en_CA` for Open Graph locale. Canonical URLs come from MkDocs; do not duplicate them in front matter or invent publication/review dates.
+Each documentation page has YAML front matter with a unique `title` and `description`, a `content_type`, and a `maturity` value. Pages outside the redirect list retain the regular theme. The redirect template uses the original title, description and social artwork. Use `en-CA` for structured-data language and `en_CA` for Open Graph locale. Canonical URLs come from MkDocs; do not duplicate them in front matter or invent publication/review dates.
 
 Allowed maturity values and their public explanations live in `mkdocs.yml` under `extra.maturity_labels`. Existing page URLs are retained, including the planned-diagrams backlog, which is linked from the diagrams overview rather than the primary navigation.
 
-Validate with `python -m pip install -r requirements.txt` in an isolated environment, then `python -m mkdocs build --strict`. Check generated metadata, maturity labels, and internal links before publishing. A successful build does not establish that a deployment occurred.
+Validate with `python -m pip install -r requirements.txt` in an isolated environment, then `python -m mkdocs build --strict`. Check that all 25 canonical, refresh and fallback URLs match their Vault destinations. Test deep links, assets and the 404 page before publishing. A successful build does not establish that a deployment occurred.
 
 ## License
 

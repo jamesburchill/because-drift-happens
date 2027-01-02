@@ -1,4 +1,4 @@
-{% extends "base.html" %}
+{% extends "vault-redirect.html" if vault_url else "base.html" %}
 
 {% block htmltitle %}
   {% if page and page.is_homepage %}
@@ -51,9 +51,6 @@
 {% endblock %}
 
 {% block content %}
-  {% if vault_url %}
-    <p class="admonition note"><a href="{{ vault_url | e }}">Read the current version in The Vault</a></p>
-  {% endif %}
   {% if page and page.meta.maturity %}
     {% set maturity = config.extra.maturity_labels[page.meta.maturity] %}
     <aside class="admonition note" aria-label="Content maturity">
