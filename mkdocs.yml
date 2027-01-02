@@ -7,6 +7,8 @@ repo_url: https://github.com/jamesburchill/because-drift-happens
 edit_uri: edit/main/docs/
 copyright: Copyright &copy; James Burchill
 strict: true
+hooks:
+  - vault_pages.py
 
 theme:
   name: material
